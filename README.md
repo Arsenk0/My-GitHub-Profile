@@ -1,5 +1,14 @@
 # 💫 About Me:
-Hi there 👋👯I’m interested in collaborating on projects related to test automation and backend integration<br>🤝I’m looking to deepen my knowledge of advanced backend patterns in Python and JavaScript<br>🌱Currently learning backend development with JavaScript and Python to strengthen technical expertise<br>💬Open to questions about QA workflows, testing tools, and macOS environment setup<br>⚡Fun fact: I use macOS and enjoy breaking code as much as writing it
+Hi there 👋 I’m **Arsen**, a passionate **QA Engineer** dedicated to ensuring software quality and breaking code to make it better. 
+
+* 🔍 **What I Do:** Specialize in manual testing for web and mobile applications, with extensive experience in subscription services and in-app purchases on both iOS and Android.
+* ⚙️ **Adaptability & Scale:** Managed over 10 projects simultaneously (with 3–4 active daily), adapting quickly to new products and fast-paced requirements.
+* 📊 **Impact & Metrics:** Consistently identify up to 150–200 bugs per month while creating and maintaining a robust library of 500+ test cases and checklists.
+* 🛠️ **Technical Edge:** Proficient in API testing, data validation (SQL/NoSQL), and precise UI verification using Figma and Chrome DevTools within Agile/Scrum environments.
+* 🎓 **Background:** Hold a Bachelor’s degree in Computer Science and communicate effectively with an Upper-Intermediate (B2) level of English.
+
+🌱 **Currently learning:** Deepening my technical expertise in backend development and advanced patterns with Python and JavaScript to transition into test automation.
+💬 **Let's connect:** Open to questions about QA workflows, structured testing tools, and macOS environment setup.
 
 
 # 💻 Tech Stack:
